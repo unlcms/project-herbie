@@ -33,3 +33,26 @@
   margin-bottom: unset;
   padding: .75em;
 }
+
+@media print {
+
+  .unlcms-logocloud-component ul {
+    display: flex !important;
+    flex-direction: column;
+    row-gap: 0 !important;
+  }
+
+  .unlcms-li-logo {
+    flex: initial;
+  }
+
+  .unlcms-li-logo a {
+    display: flex;
+    align-items: center;
+  }
+
+  .unlcms-li-logo .media-entity {
+    width: 10em;
+  }
+
+}
