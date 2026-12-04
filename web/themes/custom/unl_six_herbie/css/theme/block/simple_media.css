@@ -15,3 +15,18 @@ div.simple-media-media-entity.media-entity {
 div.simple-media-media-entity.media-entity img {
   width: 100%;
 }
+
+@media print {
+
+  .unlcms-simple-media-img-grid {
+    display: grid !important;
+  }
+
+  .unlcms-simple-media-img-translate-xy-tr,
+  .unlcms-simple-media-img-translate-xy-tl,
+  .unlcms-simple-media-img-translate-xy-br,
+  .unlcms-simple-media-img-translate-xy-bl {
+    transform: none;
+  }
+
+}
