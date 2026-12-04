@@ -53,3 +53,14 @@
     flex: 0 0 auto;
   }
 }
+
+@media print {
+  .unlcms-cta-block {
+    break-inside: avoid-page;
+  }
+
+  .unlcms-cta-wrap {
+    display: flex !important;
+    flex-direction: column !important;
+  }
+}
