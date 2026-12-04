@@ -4,3 +4,33 @@
 /* .layout__region .unlcms-component-spacer + .unlcms-component-spacer.unlcms-socialmedia-component {
   margin-top: 2em;
 } */
+
+
+@media print {
+
+  .unlcms-socialmedia-component {
+    break-inside: avoid-page;
+  }
+
+  .unlcms-socialmedia-component h2 {
+    margin-bottom: 1rem;
+    text-align: left !important;
+  }
+
+  .unlcms-socialmedia-component li:not(:last-child) {
+    margin-bottom: .56em;
+  }
+
+  .unlcms-socialmedia-component li a {
+    column-gap: .56em;
+    display: flex !important;
+    align-items: center;
+    width: fit-content !important;
+  }
+
+  .unlcms-socialmedia-component li a svg {
+    flex-shrink: 0;
+    width: fit-content !important;
+  }
+
+}
