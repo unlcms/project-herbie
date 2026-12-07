@@ -196,3 +196,46 @@
 /* .layout__region .unlcms-component-spacer + .unlcms-component-spacer.unlcms-timeline-component {
   margin-top: 2em;
 } */
+
+
+@media print {
+
+  .unlcms-timeline li {
+    margin-bottom: 0 !important;
+    padding: 0 0 1.33em 1.78em !important;
+  }
+
+  .unlcms-timeline li:last-of-type {
+    padding-right: 0;
+  }
+
+  /* Timeline points */
+  .unlcms-timeline li::before {
+    background-color: #000 !important;
+    border-color: #000 !important;
+    left: 0 !important;
+    print-color-adjust: exact;
+    top: 2px;
+    transform: none;
+  }
+
+  /* Timeline line */
+  .unlcms-timeline li:not(:last-of-type)::after {
+    border-color: transparent transparent transparent #000 !important;
+    border-width: 0 0 0 var(--timeline-line-size) !important;
+    height: 100%;
+    left: calc(calc(var(--timeline-point-size) / 2) - calc(var(--timeline-line-size) / 2)) !important;
+    position: absolute;
+    top: 2px !important;
+    transform: none !important;
+  }
+
+  .unlcms-timeline li:last-of-type::after {
+    content: none !important;
+  }
+
+  .unlcms-timeline .dcf-card-block {
+    padding: 0;
+  }
+
+}
