@@ -1,4 +1,4 @@
-  /* TANDEM */
+/* TANDEM */
 /* Resolves image overflowing from its container */
 div.unlcms-tandem div.media-entity {
   display: block;
@@ -257,3 +257,22 @@ div.unlcms-tandem div.media-entity {
     }
 
   }
+
+@media print {
+
+  .unlcms-tandem {
+    break-inside: avoid;
+    column-gap: 1em;
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .unlcms-tandem-text {
+    align-self: center;
+  }
+
+  .unlcms-tandem .dcf-columns-2 {
+    columns: 1;
+  }
+
+}
