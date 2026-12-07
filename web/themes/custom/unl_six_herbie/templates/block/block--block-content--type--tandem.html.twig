@@ -188,7 +188,7 @@
           {% set basic_tandem_image_wrapper = basic_tandem_image_wrapper|merge(['dcf-d-grid', 'unlcms-tandem-basic-img-grid']) %}
 
           <div {{ tandem_image_wrapper.addClass(basic_tandem_image_wrapper)}}>
-            {% set shadow_background_wrapper = ['dcf-16x9', 'dcf-1x1@md', 'dcf-4x3@lg', 'dcf-16x9@xl', 'dcf-z-0'] %}
+            {% set shadow_background_wrapper = ['dcf-16x9', 'dcf-1x1@md', 'dcf-4x3@lg', 'dcf-16x9@xl', 'dcf-z-0', 'dcf-d-none@print'] %}
 
             {% set shadow_position_wrapper_attribute = create_attribute() %}
             {% set shadow_background_wrapper_attribute = create_attribute() %}
