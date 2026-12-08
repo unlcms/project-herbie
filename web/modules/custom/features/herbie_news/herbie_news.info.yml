@@ -31,6 +31,6 @@ dependencies:
   - 'pathauto:pathauto'
   - 'scheduler:scheduler'
   - 'scheduler_content_moderation_integration:scheduler_content_moderation_integration'
-  - 'select2:select2'
+  - 'tagify:tagify'
 version: 1.8.1
 package: Herbie

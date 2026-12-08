@@ -73,7 +73,6 @@ dependencies:
   - 'redirect:redirect'
   - 'scheduler:scheduler'
   - 'scheduler_content_moderation_integration:scheduler_content_moderation_integration'
-  - 'select2:select2'
   - 'svg_image:svg_image'
   - 'tagify:tagify'
   - 'twig_ui:twig_ui'
