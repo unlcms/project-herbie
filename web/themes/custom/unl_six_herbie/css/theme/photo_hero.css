@@ -80,3 +80,39 @@
   }
 
 }
+
+@media print {
+
+  .unlcms-display-banner-grid {
+    break-inside: avoid;
+  }
+
+  .unlcms-display-banner-grid {
+    column-gap: 1em;
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: auto;
+    min-height: initial;
+  }
+
+  .unlcms-display-banner-media {
+    grid-area: 1 / 2 / -1 / 3;
+    height: auto;
+  }
+
+  .unlcms-display-banner-text {
+    align-self: center;
+    grid-area: 1 / 1 / -1 / 2;
+  }
+
+  .unlcms-display-banner-text-box {
+    padding-block: 0;
+  }
+
+  .unlcms-display-banner-heading,
+  .unlcms-display-banner-subhead,
+  .unlcms-display-banner-body {
+    margin-inline-start: 0 !important;
+  }
+
+}
