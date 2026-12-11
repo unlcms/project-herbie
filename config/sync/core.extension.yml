@@ -164,13 +164,14 @@ module:
   scanner: 0
   scheduler: 0
   scheduler_content_moderation_integration: 0
-  select2: 0
   serialization: 0
   sophron: 0
   svg_image: 0
   svg_image_responsive: 0
   syslog: 0
   system: 0
+  tagify: 0
+  tagify_user_list: 0
   tamper: 0
   taxonomy: 0
   telephone: 0
