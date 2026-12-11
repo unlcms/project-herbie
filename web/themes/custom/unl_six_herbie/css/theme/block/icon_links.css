@@ -102,4 +102,10 @@
 
 }
 
+@media print {
 
+  .unlcms-li-icon-link a {
+    display: flex !important;
+  }
+
+}

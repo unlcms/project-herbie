@@ -77,7 +77,7 @@
             {% endif %}
           </div>
         </div>
-        <div class="unlcms-tandem-stack-img">
+        <div class="unlcms-tandem-img unlcms-tandem-stack-img">
           <div class="dcf-h-100% dcf-w-100% dcf-relative unl-parallax-1">
             {{content.b_tandem_image}}
           </div>
@@ -129,7 +129,7 @@
             </ul>
           {% endif %}
         </div>
-        <div class="unlcms-tandem-fade-img dcf-relative dcf-w-100% dcf-h-100% dcf-16x9 unl-scroll-fx-fade-in">
+        <div class="unlcms-tandem-img unlcms-tandem-fade-img dcf-relative dcf-w-100% dcf-h-100% dcf-16x9 unl-scroll-fx-fade-in">
           {{content.b_tandem_image}}
         </div>
       </div>
@@ -188,7 +188,7 @@
           {% set basic_tandem_image_wrapper = basic_tandem_image_wrapper|merge(['dcf-d-grid', 'unlcms-tandem-basic-img-grid']) %}
 
           <div {{ tandem_image_wrapper.addClass(basic_tandem_image_wrapper)}}>
-            {% set shadow_background_wrapper = ['dcf-16x9', 'dcf-1x1@md', 'dcf-4x3@lg', 'dcf-16x9@xl', 'dcf-z-0'] %}
+            {% set shadow_background_wrapper = ['dcf-16x9', 'dcf-1x1@md', 'dcf-4x3@lg', 'dcf-16x9@xl', 'dcf-z-0', 'dcf-d-none@print'] %}
 
             {% set shadow_position_wrapper_attribute = create_attribute() %}
             {% set shadow_background_wrapper_attribute = create_attribute() %}
