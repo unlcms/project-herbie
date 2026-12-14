@@ -33,7 +33,8 @@
 
   .unlcms-display-banner-grid {
     grid-template-columns: 5.62vw 1fr 5.62vw;
-    min-height: 63svh;
+    /* Cap the preferred Display Banner height while allowing taller content to expand it. */
+    min-height: min(63svh, 31.57em);
   }
 
   .unlcms-display-banner-media {
