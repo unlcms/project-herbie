@@ -6,16 +6,16 @@
 }
 
 /* Arrows and timeline points */
-.unlcms-timeline li:nth-child(odd)::before,
-.unlcms-timeline li:nth-child(even)::before,
-.unlcms-timeline li:nth-child(odd)::after,
-.unlcms-timeline li:nth-child(even)::after {
+.unlcms-timeline > li:nth-child(odd)::before,
+.unlcms-timeline > li:nth-child(even)::before,
+.unlcms-timeline > li:nth-child(odd)::after,
+.unlcms-timeline > li:nth-child(even)::after {
   content: '';
   position: absolute;
 }
 
 /* Timeline points */
-.unlcms-timeline li::before {
+.unlcms-timeline > li::before {
   background-color: var(--dark-gray);
   border: 1px solid var(--dark-gray);
   border-radius: 50%;
@@ -24,8 +24,8 @@
 }
 
 /* Arrows */
-.unlcms-timeline li:nth-child(odd)::after,
-.unlcms-timeline li:nth-child(even)::after {
+.unlcms-timeline > li:nth-child(odd)::after,
+.unlcms-timeline > li:nth-child(even)::after {
   border-style: solid;
   height: 0;
   width: 0;
@@ -42,10 +42,10 @@
 }
 
 /* Arrows and timeline points */
-.unlcms-timeline-vertical li:nth-child(odd)::before,
-.unlcms-timeline-vertical li:nth-child(even)::before,
-.unlcms-timeline-vertical li:nth-child(odd)::after,
-.unlcms-timeline-vertical li:nth-child(even)::after {
+.unlcms-timeline-vertical > li:nth-child(odd)::before,
+.unlcms-timeline-vertical > li:nth-child(even)::before,
+.unlcms-timeline-vertical > li:nth-child(odd)::after,
+.unlcms-timeline-vertical > li:nth-child(even)::after {
   top: 50%;
   transform: translateY(-50%);
 }
@@ -61,22 +61,22 @@
   }
 
   /* Timeline list items */
-  .unlcms-timeline-vertical li {
+  .unlcms-timeline-vertical > li {
     left: var(--timeline-vertical-spacing);
     width: calc(100% - var(--timeline-vertical-spacing));
   }
 
-  .unlcms-timeline-vertical li:last-child {
+  .unlcms-timeline-vertical > li:last-child {
     margin-bottom: 0;
   }
 
   /* Timeline points */
-  .unlcms-timeline-vertical li::before {
+  .unlcms-timeline-vertical > li::before {
     left: calc(calc(var(--timeline-vertical-spacing) * -1) - calc(var(--timeline-point-size) / 2) + calc(var(--timeline-line-size) / 2));
   }
 
   /* Arrows */
-  .unlcms-timeline-vertical li::after {
+  .unlcms-timeline-vertical > li::after {
     border-color: transparent var(--bg-card) transparent transparent;
     border-width: var(--timeline-arrow-size) var(--timeline-arrow-size) var(--timeline-arrow-size) 0;
     left: calc(calc(var(--timeline-arrow-size) * -1) + 1px);
@@ -91,37 +91,37 @@
     transform: translateX(-50%);
   }
 
-  .unlcms-timeline-vertical li {
+  .unlcms-timeline-vertical > li {
     margin-bottom: 0;
     width: calc(50% - var(--timeline-vertical-spacing));
   }
 
   /* Timeline list items */
-  .unlcms-timeline-vertical li:nth-child(even) {
+  .unlcms-timeline-vertical > li:nth-child(even) {
     left: calc(50% + var(--timeline-vertical-spacing));
   }
 
-  .unlcms-timeline-vertical li:not(:first-child) {
+  .unlcms-timeline-vertical > li:not(:first-child) {
     margin-top: -2.37em;
   }
 
   /* Timeline points */
-  .unlcms-timeline-vertical li:nth-child(odd)::before {
+  .unlcms-timeline-vertical > li:nth-child(odd)::before {
     left: calc(100% + var(--timeline-vertical-spacing) - calc(var(--timeline-point-size) / 2));
   }
 
-  .unlcms-timeline-vertical li:nth-child(even)::before {
+  .unlcms-timeline-vertical > li:nth-child(even)::before {
     left: calc(calc(var(--timeline-vertical-spacing) * -1) - calc(var(--timeline-point-size) / 2));
   }
 
   /* Arrows */
-  .unlcms-timeline-vertical li:nth-child(odd)::after {
+  .unlcms-timeline-vertical > li:nth-child(odd)::after {
     border-color: transparent transparent transparent var(--bg-card);
     border-width: var(--timeline-arrow-size) 0 var(--timeline-arrow-size) var(--timeline-arrow-size);
     right: calc(calc(var(--timeline-arrow-size) * -1) + 1px);
   }
 
-  .unlcms-timeline-vertical li:nth-child(even)::after {
+  .unlcms-timeline-vertical > li:nth-child(even)::after {
     border-color: transparent var(--bg-card) transparent transparent;
     border-width: var(--timeline-arrow-size) var(--timeline-arrow-size) var(--timeline-arrow-size) 0;
     left: calc(calc(var(--timeline-arrow-size) * -1) + 1px);
@@ -135,54 +135,54 @@
   scroll-snap-type: x mandatory;
 }
 
-.unlcms-timeline-horizontal li {
+.unlcms-timeline-horizontal > li {
   scroll-snap-align: start;
 }
 
-.unlcms-timeline-horizontal li:first-of-type {
+.unlcms-timeline-horizontal > li:first-of-type {
   padding-left: 5.62vw;
 }
 
-.unlcms-timeline-horizontal li:last-of-type {
+.unlcms-timeline-horizontal > li:last-of-type {
   padding-right: 5.62vw;
 }
 
 /* Arrows and timeline points */
-.unlcms-timeline-horizontal li::before,
-.unlcms-timeline-horizontal li::after {
+.unlcms-timeline-horizontal > li::before,
+.unlcms-timeline-horizontal > li::after {
   transform: translateX(-50%);
 }
 
-.unlcms-timeline-horizontal li:not(:first-of-type):not(:last-of-type)::before,
-.unlcms-timeline-horizontal li:not(:first-of-type):not(:last-of-type)::after {
+.unlcms-timeline-horizontal > li:not(:first-of-type):not(:last-of-type)::before,
+.unlcms-timeline-horizontal > li:not(:first-of-type):not(:last-of-type)::after {
   left: 50%;
 }
 
 /* Timeline points */
-.unlcms-timeline-horizontal li::before {
+.unlcms-timeline-horizontal > li::before {
   top: 0;
 }
 
-.unlcms-timeline-horizontal li:first-of-type::before {
+.unlcms-timeline-horizontal > li:first-of-type::before {
   left: calc(50% + calc(5.62vw / 2));
 }
 
-.unlcms-timeline-horizontal li:last-of-type::before {
+.unlcms-timeline-horizontal > li:last-of-type::before {
   left: calc(50% - calc(5.62vw / 2));
 }
 
 /* Arrows */
-.unlcms-timeline-horizontal li::after {
+.unlcms-timeline-horizontal > li::after {
   border-color: transparent transparent var(--bg-card) transparent;
   border-width: 0 var(--timeline-arrow-size) var(--timeline-arrow-size) var(--timeline-arrow-size);
   top: calc(1.78em - var(--timeline-arrow-size) + 1px);
 }
 
-.unlcms-timeline-horizontal li:first-of-type::after {
+.unlcms-timeline-horizontal > li:first-of-type::after {
   left: calc(50% + calc(5.62vw / 2));
 }
 
-.unlcms-timeline-horizontal li:last-of-type::after {
+.unlcms-timeline-horizontal > li:last-of-type::after {
   left: calc(50% - calc(5.62vw / 2));
 }
 
