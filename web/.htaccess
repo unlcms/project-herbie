@@ -304,7 +304,7 @@ AddType image/webp .webp
 
   # sheldon
   RewriteCond %{HTTP_HOST} sheldonartmuseum\.org
-  RewriteRule ^collection(.*)$ https://emp-web-95.zetcom.ch/eMP/eMuseumPlus?service=ExternalInterface&module=exhibition&viewType=detailList [R=301,L]
+  RewriteRule ^collection(.*)$ https://sheldon.zetcom.net/en/ [R=301,L]
 
   RewriteCond %{HTTP_HOST} ^sheldon\.unl\.edu$
   RewriteRule ^(.*)$ https://sheldonartmuseum.org/ [R=301,L]
